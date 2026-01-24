@@ -398,37 +398,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **[Hugging Face](https://huggingface.co/)** - Diffusers and Transformers libraries
 - **[React](https://react.dev/)** & **[Tailwind CSS](https://tailwindcss.com/)** - Frontend frameworks
 
-## 📧 Contact & Support
-
-- **Issues**: [GitHub Issues](https://github.com/premshah06/FloorMind/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/premshah06/FloorMind/discussions)
-- **Email**: premshah06@example.com
-
-## 📖 Citation
-
-If you use FloorMind in your research or project, please cite:
-
-```bibtex
-@software{floormind2025,
-  title={FloorMind: AI-Powered Floor Plan Generation with Stable Diffusion XL},
-  author={Prem Shah},
-  year={2025},
-  url={https://github.com/premshah06/FloorMind},
-  version={1.0.0}
-}
-```
-
-## 🗺️ Roadmap
-
-- [ ] Support for custom LoRA adapters
-- [ ] Multi-floor building generation
-- [ ] 3D floor plan export
-- [ ] Integration with CAD software
-- [ ] Mobile app (iOS/Android)
-- [ ] Cloud deployment templates (AWS, GCP, Azure)
-
----
-
 <div align="center">
 
 **⭐ Star this repo if you find it useful!**
