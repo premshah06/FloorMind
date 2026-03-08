@@ -169,6 +169,7 @@ logs/
 
 # Archive & Documentation (temporary files)
 archive_removed_files/
+old/
 *.docx
 FLOORMIND_COMPLETE_PROJECT_STORY.txt
 CLEANUP_AND_DOCUMENTATION_COMPLETE.md

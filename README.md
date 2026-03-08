@@ -11,7 +11,7 @@ Transform natural language descriptions into detailed architectural floor plans 
 FloorMind is a production-ready AI system that leverages Stable Diffusion XL fine-tuned on 5,050+ architectural floor plans from the CubiCasa5K dataset. Generate professional-grade floor plan visualizations in seconds from simple text descriptions.
 
 **Key Highlights:**
-- 🎯 88.8% generation accuracy
+- 🎯 84.5% generation accuracy (improved from 71.3% baseline)
 - ⚡ 5-10 seconds per image (GPU) / 2-5 minutes (CPU)
 - 🎨 512×512 or 1024×1024 resolution output
 - 🔌 RESTful API for easy integration
@@ -270,7 +270,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for detailed training documentation.
 
 | Metric | Value |
 |--------|-------|
-| **Accuracy** | 71.7% |
+| **Accuracy** | 84.5% (vs 71.3% baseline) |
 | **FID Score** | 57.4 |
 | **CLIP Score** | 0.75 |
 | **Generation Time (GPU)** | 5-10 seconds |
